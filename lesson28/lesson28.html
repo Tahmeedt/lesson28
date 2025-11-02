@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="result"></h1>
+    <h1 id="result2"></h1>
+    <h1 id="result3"></h1>
+    <h1 id="result4"></h1>
+    <h1 id="result5"></h1>
+    <h1 id="result6"></h1>
+
+    <script>
+
+        var text = "I like to play games"
+
+        var position = text.search("play")
+        document.getElementById("result").innerHTML = position
+
+        var replace = text.replace("games", "football")
+        document.getElementById("result2").innerHTML = replace
+
+
+        var x = 56
+        var y = 78
+
+        var newX = String(x)
+        var newY = String(y)
+
+        var add = newX + newY
+
+        document.getElementById("result3").innerHTML = add
+
+        var add2 = x + y
+        document.getElementById("result4").innerHTML = add
+
+        document.getElementById("result5").innerHTML = typeof(newX)
+        document.getElementById("result6").innerHTML = typeof(newY)
+
+        
+    </script>
+    
+</body>
+</html>
